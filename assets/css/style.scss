@@ -3,6 +3,14 @@
 
 @import "main.scss";
 
+@font-face {
+  font-family: 'Boston Angel';
+  src: url('{{ "/assets/fonts/BostonAngel.woff2" | relative_url }}') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 #navbar {
     opacity: 0.95;
 }
